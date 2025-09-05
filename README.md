@@ -1,11 +1,12 @@
-Logistic Regression with PySpark on Google Dataproc 
+# Logistic Regression with PySpark on Google Dataproc 
+
 This repository contains a Jupyter Notebook that demonstrates how to implement a logistic regression classifier using PySpark ML on Google Cloud Dataproc. The project is based on a Google Cloud Skillboost lab and focuses on predicting US internal flight delays. ✈️
 
 📝 Project Overview
-The main objective of this project is to build a machine learning model to predict whether a flight will arrive on time (i.e., less than 15 minutes of delay). The model is trained on a dataset of US internal flights, leveraging the power of distributed computing with Spark on Dataproc.
+  The main objective of this project is to build a machine learning model to predict whether a flight will arrive on time (i.e., less than 15 minutes of delay). The model is trained on a dataset of US internal flights, leveraging the power of distributed computing with Spark on Dataproc.
 
 ✨ Key Features
-Data Processing with PySpark: Utilizes Spark SQL to query and clean a large dataset of flight information.
+  Data Processing with PySpark: Utilizes Spark SQL to query and clean a large dataset of flight information.
 
 Logistic Regression Model: Implements a logistic regression classifier to predict flight delays.
 
